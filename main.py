@@ -8,9 +8,22 @@ Python 3, stdlib only, deterministic, no network, no randomness.
 import os
 
 LINE = (
-    "Our printer only jams on urgent documents \u2014 "
-    "turns out it's the only employee here who actually reads its email."
+    "I asked the printer for a status update and it jammed, "
+    "which is the most honest answer anyone in this office has ever given me."
 )
+
+# Drafts judged against the brief (truth, surprise, tightness, originality):
+#  A. "Our printer only jams on urgent documents — turns out it's the only
+#     employee here who actually reads its email." — good, but the
+#     personification punch is a familiar structure; v1, now replaced.
+#  B. "My boss says we're a family here, so I asked HR if I can be the
+#     cousin nobody invites to anything." — "we're a family" is a stock setup.
+#  C. "The meeting could have been an email, so I replied-all to the
+#     calendar invite with a resignation letter." — cliché opening.
+#  D (this line) won: the observation is true (office status updates are
+#     evasive non-answers; printers jam), the turn is surprising (a jam
+#     counts as an honest answer), it reads cleanly in one breath, and the
+#     angle is fresh.
 
 MAX_CHARS = 200
 

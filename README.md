@@ -8,9 +8,9 @@ Entry for the [make.fun](https://make.fun/bounty/u-rama-melon-make-the-ai-judge-
 
 The entry:
 
-> Our printer only jams on urgent documents — turns out it's the only employee here who actually reads its email.
+> I asked the printer for a status update and it jammed, which is the most honest answer anyone in this office has ever given me.
 
-The joke lands on a truth every office worker knows (the printer only ever breaks when it matters most) and turns it on its head: the machine is the one colleague who actually reads its email.
+The joke lands on a truth every office worker knows (status updates are evasive non-answers, and the printer always breaks) and turns it on its head: the machine's jam is the most honest answer anyone in the office has ever given.
 
 ## Run it
 
